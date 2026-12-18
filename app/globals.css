@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+  DESIGN TOKENS
+  Values copied from the Figma file (page frame "Container", node 4:4).
+  Change colours here only; every component reads these names.
+*/
+@theme {
+  --color-forest: #174b3a; /* Deep Forest Green: primary buttons, logo, links */
+  --color-offwhite: #f8f7f2; /* Warm Off-White: page background */
+  --color-charcoal: #252525; /* Charcoal: headings, hero background */
+  --color-sand: #e8dcc8; /* Soft Sand: secondary button, image placeholders */
+  --color-body: #404944; /* body text */
+  --color-line: #c0c9c3; /* borders */
+  --color-pill: #f3f0ef; /* language switcher track */
+
+  /* Fonts. The CSS variables are created by app/[locale]/layout.tsx. */
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-raleway), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-source-code), ui-monospace, monospace;
+  --font-tamil: var(--font-noto-tamil), system-ui, sans-serif;
+  --font-sinhala: var(--font-noto-sinhala), system-ui, sans-serif;
+}
+
+/* Base page styles */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px; /* keeps section titles clear of the header when jumping */
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+  TAMIL AND SINHALA
+  Playfair Display and Raleway have no Tamil or Sinhala letters, so when the
+  page language is Tamil or Sinhala the Noto fonts are used for all text.
+  The lang attribute is set on <html> in app/[locale]/layout.tsx.
+*/
+html:lang(ta),
+html:lang(ta) .font-display,
+html:lang(ta) .font-body {
+  font-family: var(--font-tamil);
+}
+
+html:lang(si),
+html:lang(si) .font-display,
+html:lang(si) .font-body {
+  font-family: var(--font-sinhala);
+}
+
+/* Keyboard focus that is easy to see on every background */
+:focus-visible {
+  outline: 3px solid var(--color-forest);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Respect users who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

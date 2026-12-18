@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "WONDER LAND | Discover the Wonders of Sri Lanka",
+    "description": "A discovery platform for local and international travellers exploring Sri Lanka's beaches, highlands, wildlife, heritage and family attractions."
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "experiences": "Experiences",
+    "gallery": "Gallery",
+    "about": "About Us",
+    "contact": "Contact",
+    "exploreNow": "Explore Now"
+  },
+  "language": "Language",
+  "menuOpen": "Open menu",
+  "menuClose": "Close menu",
+  "hero": {
+    "titleLine1": "Discover the",
+    "titleLine2": "Wonders of Sri Lanka",
+    "body": "From golden beaches and misty mountains to exciting adventures and unforgettable experiences, discover everything that makes Sri Lanka extraordinary.",
+    "primaryCta": "Explore Destinations",
+    "secondaryCta": "Discover Experiences",
+    "imageAlt": "Sunrise over misty emerald tea plantations and mountain ridges in Sri Lanka"
+  },
+  "categories": {
+    "title": "Discover Sri Lanka",
+    "body": "Explore six distinct ways to experience the island, from tranquil southern shores to ancient highland trails and vibrant family attractions.",
+    "items": [
+      {
+        "id": "beaches",
+        "title": "Beaches & Coastal Escapes",
+        "description": "Sun-drenched bays, coral reefs, and palm-lined southern coves along the Indian Ocean.",
+        "alt": "Palm-fringed golden beach and turquoise ocean waves in Sri Lanka"
+      },
+      {
+        "id": "mountains",
+        "title": "Mountains & Waterfalls",
+        "description": "Cool highland ridges, cloud forests, and dramatic cascades across the central hills.",
+        "alt": "Misty green mountains and cascading waterfall in central Sri Lanka"
+      },
+      {
+        "id": "heritage",
+        "title": "Historical & Cultural Heritage",
+        "description": "Sacred ancient cities, rock fortresses, and centuries-old living traditions.",
+        "alt": "Ancient Sri Lankan stone stupa and carved temple ruins"
+      },
+      {
+        "id": "wildlife",
+        "title": "Nature & Wildlife",
+        "description": "Elephant gatherings, leopard sanctuaries, and biodiverse rainforest reserves.",
+        "alt": "Wild Sri Lankan elephants near a lake in Minneriya National Park"
+      },
+      {
+        "id": "adventure",
+        "title": "Adventure & Outdoor Activities",
+        "description": "Ridge treks, river rafting, surfing breaks, and scenic highland cycling routes.",
+        "alt": "Hikers trekking along an emerald mountain ridge in Sri Lanka"
+      },
+      {
+        "id": "entertainment",
+        "title": "Entertainment & Family Attractions",
+        "description": "Lively waterfront promenades, cultural shows, water parks, and evening festivals.",
+        "alt": "Evening coastal promenade with warm lights and family dining in Sri Lanka"
+      }
+    ]
+  },
+  "destinations": {
+    "title": "Popular Destinations",
+    "body": "Iconic towns and natural landmarks loved by travellers from around the world.",
+    "cta": "Plan a Custom Route",
+    "explore": "Explore More",
+    "items": [
+      {
+        "id": "ella",
+        "name": "Ella",
+        "description": "Misty mountain ridges, the iconic Nine Arch Bridge, and scenic highland train journeys.",
+        "alt": "Nine Arch Bridge surrounded by lush green hills in Ella, Sri Lanka"
+      },
+      {
+        "id": "sigiriya",
+        "name": "Sigiriya",
+        "description": "Ancient 5th-century rock fortress crowned by royal gardens and sweeping jungle vistas.",
+        "alt": "Sigiriya Lion Rock fortress rising above emerald jungle at sunrise"
+      },
+      {
+        "id": "mirissa",
+        "name": "Mirissa",
+        "description": "Crescent-shaped golden beaches, Coconut Tree Hill sunsets, and blue whale watching.",
+        "alt": "Coconut Tree Hill overlooking the golden bay of Mirissa, Sri Lanka"
+      },
+      {
+        "id": "nuwara-eliya",
+        "name": "Nuwara Eliya",
+        "description": "Velvet emerald tea estates, crisp mountain air, and serene lakeside botanical gardens.",
+        "alt": "Rolling green tea estates and highland bungalow in Nuwara Eliya"
+      }
+    ]
+  },
+  "experiences": {
+    "title": "Explore Experiences",
+    "body": "Handpicked adventures, wildlife encounters, and joyful entertainment curated for every kind of traveller.",
+    "items": [
+      {
+        "label": "RIVERS & RIDGES",
+        "title": "Adventure & Thrills",
+        "description": "White-water rafting in Kitulgala, coastal surfing in Arugam Bay, and sunrise summit hikes.",
+        "alt": "White-water rafting on an emerald river in Kitulgala, Sri Lanka"
+      },
+      {
+        "label": "NATIONAL PARKS",
+        "title": "Nature & Wildlife",
+        "description": "Guided dawn safaris in Yala and Udawalawe, mangrove boat tours, and birding trails.",
+        "alt": "Sri Lankan leopard resting on a granite rock in Yala National Park"
+      },
+      {
+        "label": "CULTURE & EVENINGS",
+        "title": "Entertainment & Fun",
+        "description": "Kandyan drum and dance showcases, Colombo waterfront nightlife, and beachfront dining.",
+        "alt": "Traditional Sri Lankan Kandyan cultural dance performance"
+      },
+      {
+        "label": "ALL AGES",
+        "title": "Family Getaways",
+        "description": "Calm lagoon resorts, turtle conservation visits, botanical gardens, and scenic rail rides.",
+        "alt": "Family walking along a palm-lined Sri Lankan lagoon at sunset"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Photo Gallery",
+    "body": "Moments captured across Sri Lanka's coasts, railways, tea hills, and historic forts.",
+    "items": [
+      { "alt": "Historic Galle Fort lighthouse and palm trees at sunset" },
+      { "alt": "Classic blue highland train curving through green tea plantations" },
+      { "alt": "Golden coastline of Mirissa viewed from Coconut Tree Hill" },
+      { "alt": "Freshly picked Ceylon green tea leaves in a woven basket" }
+    ]
+  },
+  "about": {
+    "titleLine1": "Your Gateway to",
+    "titleLine2": "Discovering Sri Lanka",
+    "body": "WONDER LAND brings together the very best of Sri Lankan hospitality, nature, and entertainment in one curated discovery platform. Whether you are planning a quiet coastal retreat, a highland rail adventure, or an unforgettable family holiday, we connect local and international travellers with trusted destinations and authentic island experiences.",
+    "imageAlt": "Boutique Sri Lankan eco-pavilion overlooking misty green hills at dawn"
+  },
+  "contact": {
+    "titleLine1": "Let's Plan Your",
+    "titleLine2": "Next Adventure",
+    "body": "Speak with our Sri Lanka travel specialists for custom routes, family attraction passes, and seasonal recommendations.",
+    "addressTitle": "Colombo Discovery Lounge",
+    "emailTitle": "Email Us",
+    "phoneTitle": "Telephone",
+    "whatsappCta": "Chat on WhatsApp",
+    "whatsappMessage": "Hello WONDER LAND, I would like help planning a trip to Sri Lanka.",
+    "whatsappNotSet": "WhatsApp number not set yet",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Amaya Fernando",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "interest": "Travel Interest",
+      "interestPlaceholder": "Choose an interest",
+      "notSure": "Not sure yet",
+      "message": "Message",
+      "messagePlaceholder": "Tell us your preferred dates, group size, and places you would love to visit.",
+      "submit": "Send Inquiry",
+      "sending": "Sending...",
+      "success": "Thank you. Our travel team will reply to you by email.",
+      "error": "Something went wrong. Please try again, or chat with us on WhatsApp.",
+      "requiredField": "Please fill in this field.",
+      "invalidEmail": "Please enter a valid email address.",
+      "messageTooShort": "Please write a few more words so we can help you.",
+      "consent": "I agree that WONDER LAND may store my enquiry and contact me about it, as described in the {privacyLink}.",
+      "privacyLink": "Privacy Notice",
+      "consentRequired": "Please tick this box so we can receive your enquiry."
+    }
+  },
+  "footer": {
+    "tagline": "Your curated gateway to Sri Lanka's finest beaches, misty highlands, wildlife parks, and family entertainment.",
+    "quickLinks": "QUICK LINKS",
+    "categories": "CATEGORIES",
+    "followUs": "FOLLOW US",
+    "followBody": "Daily travel stories and seasonal highlights from across the island.",
+    "copyright": "© 2026 WONDER LAND Sri Lanka. All rights reserved.",
+    "crafted": "Crafted for unforgettable island journeys.",
+    "social": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "youtube": "YouTube",
+      "notSet": "Link not set yet"
+    }
+  }
+}
