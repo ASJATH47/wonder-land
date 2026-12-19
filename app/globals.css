@@ -14,12 +14,12 @@
   --color-line: #c0c9c3; /* borders */
   --color-pill: #f3f0ef; /* language switcher track */
 
-  /* Fonts. The CSS variables are created by app/[locale]/layout.tsx. */
-  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
-  --font-body: var(--font-raleway), system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: var(--font-source-code), ui-monospace, monospace;
-  --font-tamil: var(--font-noto-tamil), system-ui, sans-serif;
-  --font-sinhala: var(--font-noto-sinhala), system-ui, sans-serif;
+  /* Fonts. Loaded by the stylesheet link in app/[locale]/layout.tsx. */
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Raleway", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+  --font-tamil: "Noto Sans Tamil", system-ui, sans-serif;
+  --font-sinhala: "Noto Sans Sinhala", system-ui, sans-serif;
 }
 
 /* Base page styles */
